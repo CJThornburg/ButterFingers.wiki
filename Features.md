@@ -18,7 +18,8 @@ Future Features
 
 Text Card Management- 
 Users will be able to like a text block
-This will save for the user, and allow a "popular" text display
+This will save for the user, and allow a "popular" text display.
+User will be able to unlike a text block
 
 
 ***
@@ -28,14 +29,12 @@ Site wide Leaderboards will be displayed and searchable for your placement.
 
 
 ***
-
+Bonus
 Favorites -:
-Users should be able to view all of their favorite products.
-Users should be able to favorite products.
-Users should be able to delete products from their favorites.
+Aws implementation for profile pic
+Aws implementation to allow video uploads for high scores
 
 ***
 
-Bonus: Past Orders/Reorder
-Users should be able to view their past orders.
-Users should be able to reorder any of their past orders.
+ Past Orders/Reorder
+Report Text block feature, automatic removal after 3 reports
