@@ -30,7 +30,6 @@ Site wide Leaderboards will be displayed and searchable for your placement.
 
 ***
 Bonus
-Favorites -:
 Aws implementation for profile pic
 Aws implementation to allow video uploads for high scores
 
