@@ -29,12 +29,9 @@
 
 ***
 #  Future Features
-## Text Card Management
-
-* Users will be able to like a text block
-* This will save for the user, and allow a "popular" text display.
-* User will be able to unlike a text block
-
+## AWS Implementation
+* Aws implementation for profile pic
+*  Aws implementation to allow video uploads for high scores
 
 ***
 ## Search Leaderboard
@@ -44,9 +41,11 @@
 
 ***
 ## Bonus Features
-## AWS Implementation
-* Aws implementation for profile pic
-*  Aws implementation to allow video uploads for high scores
+## Text Card Management
+
+* Users will be able to like a text block
+* This will save for the user, and allow a "popular" text display.
+* User will be able to unlike a text block
 
 ***
 
