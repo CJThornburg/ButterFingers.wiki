@@ -31,7 +31,7 @@
 #  Future Features
 ## AWS Implementation
 * Aws implementation for profile pic
-*  Aws implementation to allow video uploads for high scores
+* Aws implementation for keyboard cover photo
 
 ***
 ## Search Leaderboard
